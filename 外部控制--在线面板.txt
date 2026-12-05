@@ -4,3 +4,6 @@ https://metacubexd.pages.dev/#/setup
 
 2、Zashboard 面板
 https://board.zash.run.place/#/setup
+
+3、Zashboard 面板GitHub仓库地址
+https://github.com/Zephyruso/zashboard
